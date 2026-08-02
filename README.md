@@ -1,4 +1,4 @@
-﻿# NoCameraMirror
+# NoCameraMirror
 
 A lightweight Vencord theme that removes Discord's camera mirror effect from your own webcam preview.
 
@@ -20,19 +20,3 @@ Created by [feve](https://github.com/fevegit).
 ## License
 
 MIT
-
-<!-- spanish-documentation:start -->
-## Documentación en español
-
-**NoCameraMirror** elimina el efecto espejo únicamente de tu propia previsualización de cámara en Discord.
-
-La imagen que reciben las demás personas no se modifica. El tema solo cambia cómo ves tu cámara localmente.
-
-### Instalación
-
-Copia `NoCameraMirror.theme.css` en la carpeta de temas de Vencord y activa **NoCameraMirror** desde los ajustes de temas.
-
-### Desinstalación
-
-Desactiva el tema y elimina `NoCameraMirror.theme.css` de la carpeta de temas.
-<!-- spanish-documentation:end -->
